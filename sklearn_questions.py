@@ -69,7 +69,7 @@ class KNearestNeighbors(ClassifierMixin, BaseEstimator):
 
     def fit(self, X, y):
         """Fitting function.
-        
+
         Parameters
         ----------
         X : ndarray, shape (n_samples, n_features)
